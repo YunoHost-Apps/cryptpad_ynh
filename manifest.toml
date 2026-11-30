@@ -5,7 +5,7 @@ name = "CryptPad"
 description.en = "Collaborative office suite that is end-to-end encrypted and open-source"
 description.fr = "Suite bureautique chiffrée pour la collaboration en temps réel"
 
-version = "2026.10.1~ynh1"
+version = "2026.10.2~ynh1"
 
 maintainers = ["ddataa"]
 
@@ -46,8 +46,8 @@ ram.runtime = "50M"
 [resources]
 
         [resources.sources.main]
-        url = "https://github.com/cryptpad/cryptpad/archive/refs/tags/2026.10.1.tar.gz"
-        sha256 = "8176627ad4270c38b14eee9af3fd8a575dbd12efda30ad290b7569395cba8762"
+        url = "https://github.com/cryptpad/cryptpad/archive/refs/tags/2026.10.2.tar.gz"
+        sha256 = "a7ac3b69cc4421ae2f51d06875956dc565dc5609bb2d67c4b22d116f2bc9d3be"
         autoupdate.strategy = "latest_github_tag"
 
     [resources.ports]
