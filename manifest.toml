@@ -52,7 +52,10 @@ ram.runtime = "50M"
 
     [resources.ports]
     main.default = 3000
-    socket.default = 3003
+    front.default = 3010
+    core.default = 3020
+    storage.default = 3030
+    socket.default = 3040
 
     [resources.system_user]
 

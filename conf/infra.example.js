@@ -27,19 +27,19 @@ module.exports = {
     "front": [
         {
             host: "127.0.0.1",
-            port: __PORT__, // Public http and websocket port
+            port: __PORT_FRONT__, // Public http and websocket port
         }
     ],
     "core": [
         {
             host: "127.0.0.1",
-            port: __PORT__, // Internal websocket between all nodes
+            port: __PORT_CORE__, // Internal websocket between all nodes
         }
     ],
     "storage": [
         {
             host: "127.0.0.1",
-            port: __PORT__, // Public port to serve "blob", "block", etc.
+            port: __PORT_STORAGE__, // Public port to serve "blob", "block", etc.
             wsPort: __PORT_SOCKET__, // Internal websocket between storage nodes
         }
     ]
